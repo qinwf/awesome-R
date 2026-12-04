@@ -564,6 +564,7 @@ Angle Regression
 
 * [git2r](https://github.com/ropensci/git2r) - Gives you programmatic access to Git repositories from R.
 * [Conda](https://anaconda.org/r/repo) - Most R packages are available through the Conda polyglot cross-platform dependency manager.
+* [CRAN R Packages MCP](https://github.com/theluckystrike/cran-r-packages-ecosystem-mcp) - Open-source Model Context Protocol server for searching CRAN package metadata, versions, dependencies, and download counts without an API key.
 
 ## Other Interpreters
 *Alternative R engines.*
