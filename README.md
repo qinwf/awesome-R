@@ -111,6 +111,7 @@ for <a target="_blank" href="https://github.com/rstudio/RStartHere/blob/master/t
 * [tidyverse](https://github.com/hadley/tidyverse) - Easily install and load packages from the tidyverse.
 * [snakecase](https://github.com/Tazinho/snakecase) - Automatically parse and convert strings into cases like snake or camel among others.
 * [DataExplorer](https://github.com/boxuancui/DataExplorer) - Fast exploratory data analysis with minimum code.
+* [datagrade](https://github.com/ohalukdemirhan/datagrade) - Data quality assessment on the ISO/IEC 25012 model, with no data dictionary needed.
 
 ## Data Formats
 *Packages for reading and writing data of different formats.*
