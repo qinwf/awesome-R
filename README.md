@@ -227,6 +227,7 @@ for <a target="_blank" href="https://github.com/rstudio/RStartHere/blob/master/t
 * [RSiteCatalyst](https://github.com/randyzwitch/RSiteCatalyst) - R client library for the Adobe Analytics.
 * [plumber](https://github.com/trestletech/plumber) - A library to expose existing R code as web API.
 * [golem](https://thinkr-open.github.io/golem/) - A framework for building production-grade Shiny apps.
+* [autotouch](https://github.com/Autotouch-AI/autotouch-r) - CRAN-ready R client for the [Autotouch AI](https://www.autotouch.ai) B2B sales engagement REST API (also published on [R-Universe](https://autotouch-ai.r-universe.dev)).
 
 ## Parallel Computing
 *Packages for parallel computing.*
