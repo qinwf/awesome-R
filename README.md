@@ -564,6 +564,7 @@ Angle Regression
 
 * [git2r](https://github.com/ropensci/git2r) - Gives you programmatic access to Git repositories from R.
 * [Conda](https://anaconda.org/r/repo) - Most R packages are available through the Conda polyglot cross-platform dependency manager.
+* [homecalculators](https://github.com/instabids/home-calculators-r) - Zero-dependency base-R package of 36 pure-math residential sizing calculators and Open Home Quote Standard (OHQS) v1 offline validators.
 
 ## Other Interpreters
 *Alternative R engines.*
